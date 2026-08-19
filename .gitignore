@@ -1,7 +1,0 @@
-.env
-__pycache__/
-*.pyc
-venv/
-.venv/
-Python-3.11.16/
-node_modules/
