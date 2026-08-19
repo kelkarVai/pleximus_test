@@ -1,0 +1,73 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+.app {
+  display: grid;
+  grid-template-columns: 260px 1fr 280px;
+  height: 100vh;
+}
+.panel {
+  border-right: 1px solid #1e293b;
+  overflow: auto;
+}
+.panel.right {
+  border-right: none;
+  border-left: 1px solid #1e293b;
+}
+.card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 8px;
+}
+button {
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #334155;
+  background: #0b1220;
+  color: #e2e8f0;
+}
+.chat-layout {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  height: 100vh;
+}
+.chat-messages {
+  overflow: auto;
+  padding: 16px;
+}
+.msg {
+  max-width: 80%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.msg.user { background: #1d4ed8; margin-left: auto; }
+.msg.assistant { background: #1f2937; margin-right: auto; }
+.msg.tool { background: #064e3b; margin-right: auto; }
+.composer {
+  border-top: 1px solid #1e293b;
+  padding: 12px;
+}
+@media (max-width: 1000px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+  .panel, .panel.right {
+    display: none;
+  }
+}
